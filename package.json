@@ -1,0 +1,21 @@
+{
+  "name": "brujulaai-livel",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Herramienta pública para revisar mensajes y noticias antes de compartir. Desarrollada por LIVEL.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest",
+    "framer-motion": "latest"
+  },
+  "devDependencies": {}
+}
